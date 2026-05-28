@@ -52,9 +52,14 @@ I have a strong passion for algorithms, mathematics, and problem-solving. I am c
 <br/>
 
 
-## Featured Repositories  
+## Featured Projects  
 
 <div align="center">  
+
+<br/> 
+
+[![subnautidex](https://img.shields.io/badge/subnautidex-INTERACTIVE%20SUBNAUTICA%20DATABASE-181717?style=for-the-badge&logo=google-chrome&logoColor=white)](https://subnautidex.com)  
+<sub>🌐 SvelteKit · TypeScript · Tailwind CSS · Fuse.js</sub>
 
 <br/> 
 
